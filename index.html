@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Homework-5</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <section>
+        <div class="container"></div>
+        <h1>Проста форма-анкета</h1>
+        <form>
+          <input type="hidden" name="page" value="about page" />
+          <fieldset>
+            <legend>Заповніть ваші дані</legend>
+            <p>
+              <label for="Ваше ім'я">Ваше ім'я</label>
+              <input
+                id="Ваше ім'я"
+                name="Ваше ім'я"
+                type="text"
+                required
+                title="This field is realy inportant"
+                placeholder="Введіть своє ім'я"
+              />
+            </p>
+            <p>
+              <label>
+                <span>Ваше прізвище</span>
+                <input
+                  name="Ваше прізвище"
+                  type="text"
+                  required
+                  placeholder="Введіть ваше прізвище"
+                />
+              </label>
+            </p>
+            <p>
+              <label>
+                <span>Електронна пошта:</span>
+                <input
+                  type="Електронна пошта:"
+                  name="Електронна пошта:"
+                  id="email"
+                  placeholder="email"
+                  required
+                />
+              </label>
+            </p>
+
+            <p>
+              <label>
+                <span>Телефон:</span>
+                <input
+                  type="Телефон"
+                  name="Телефон"
+                  id="phone"
+                  placeholder="phone"
+                />
+              </label>
+            </p>
+          </fieldset>
+
+          <fieldset>
+            <legend>Данні про ваш курс</legend>
+            <p>
+              <label>
+                <span> Оберіть ваш курс</span>
+              </label>
+            </p>
+            <p>
+              <select
+                name="Оберіть ваш курс"
+                id="Оберіть ваш курс"
+                placeholder="Оберіть ваш курс"
+              >
+                <option value="" disabled selected>Оберіть ваш курс</option>
+                <option value="Basic">FE Basic</option>
+                <option value="Pro">FE Pro</option>
+                <option value="React">FE Reakt</option>
+              </select>
+            </p>
+            <p>Чи виконуєте ви домашнє завдання?</p>
+            <p>
+              <label>
+                <input
+                  type="radio"
+                  name="option"
+                  id="Так,виконую"
+                  value="Так,виконую"
+                />
+                <span>Так,виконую</span>
+              </label>
+              <br />
+              <label>
+                <input
+                  type="radio"
+                  name="option"
+                  id="Ні,не встигаю"
+                  value="Ні,не встигаю"
+                />
+                <span>Ні,не встигаю</span>
+              </label>
+            </p>
+            <p>Додаткова інформація:</p>
+            <p>
+              <label>
+                <input
+                  type="checkbox"
+                  name="option"
+                  id="Буду продовжувати навчання"
+                  value="Буду продовжувати навчання"
+                />
+                <span>Буду продовжувати навчання</span>
+              </label>
+            </p>
+            <p>
+              <label>
+                <input
+                  type="checkbox"
+                  name="option"
+                  id="Додатково вивчаю англійську мову"
+                  value="Додатково вивчаю англійську мову"
+                />
+                <span>Додатково вивчаю англійську мову</span>
+              </label>
+            </p>
+          </fieldset>
+          <p>
+            <textarea
+              cols="204"
+              rows="5"
+              style="resize: none"
+              maxlength="100"
+              type="Comment"
+              name="Comment"
+              id="Comment"
+              placeholder="Comment"
+              required
+            ></textarea>
+          </p>
+          <p>
+            <label>
+              <input
+                type="send"
+                name="send"
+                id="Зберегти відповідь"
+                placeholder="Зберегти відповідь"
+              />
+            </label>
+          </p>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
